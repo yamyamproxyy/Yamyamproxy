@@ -1,1 +1,0 @@
-hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?security=tls&obfs=salamander&obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE&insecure=0&sni=portal-702s5.tokmods.top#%DB%8C%D8%A7%D9%85%E2%80%8C%DB%8C%D8%A7%D9%85%20%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C%20%7C%20%40YamYamProxy
