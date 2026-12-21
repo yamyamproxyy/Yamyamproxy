@@ -1,9 +1,9 @@
 {
-  "total_configs": 480,
-  "online_configs": 441,
-  "offline_configs": 39,
-  "secure_configs": 342,
-  "countries": 36,
+  "total_configs": 487,
+  "online_configs": 433,
+  "offline_configs": 54,
+  "secure_configs": 361,
+  "countries": 38,
   "active_sources": 169,
-  "last_update": "2026-12-21T05:17:33Z"
+  "last_update": "2026-12-21T13:01:08Z"
 }
